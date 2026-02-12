@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For Nikky 💖</title>
+<style>
+body{
+    margin:0;
+    padding:0;
+    font-family: 'Segoe UI', sans-serif;
+    text-align:center;
+    background: linear-gradient(to right, #ffb6c1, #ff69b4); /* PINK BACKGROUND */
+    overflow:hidden;
+}
+
+.container{
+    padding:30px;
+}
+
+h1{
+    color:#fff;
+}
+
+.message{
+    background:white;
+    padding:20px;
+    border-radius:20px;
+    display:inline-block;
+    margin-top:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+button{
+    padding:10px 20px;
+    margin:10px;
+    border:none;
+    border-radius:20px;
+    font-size:16px;
+    cursor:pointer;
+    background:#ff1493;
+    color:white;
+}
+
+button:hover{
+    background:#c71585;
+}
+
+#result{
+    margin-top:20px;
+    font-size:20px;
+    color:#fff;
+}
+
+.flower{
+    position:absolute;
+    top:-50px;
+    font-size:24px;
+    animation: fall 5s linear infinite;
+}
+
+@keyframes fall{
+    to{
+        transform:translateY(100vh);
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Hloo my dear Nikky 💖</h1>
+
+    <div class="message">
+        <p><b>Special for Nikky 🌸</b></p>
+        <p>
+        Teri hasi se hi meri pehchaan hai Nikky,<br>
+        Tu hi meri khushi, tu hi meri jaan hai Nikky,<br>
+        Is Hug Day par bas itna sa kehna hai…<br>
+        Mere dil ka har raasta tere naam hai Nikky ❤️
+        </p>
+
+        <p><b>Do you like me?</b></p>
+
+        <button onclick="yesClick()">YES 💖</button>
+        <button onclick="yesClick()">YES (Zyada wala) 💘</button>
+
+        <div id="result"></div>
+    </div>
+</div>
+
+<script>
+function yesClick(){
+    document.getElementById("result").innerHTML = 
+    "🤗 Happy Hug Day Nikky 🤗<br><br>" +
+    "Main hamesha tumhari respect aur care karunga ❤️<br>" +
+    "<br>Love you Nikky 💖<br><br>" +
+    "<button onclick='loveSelect()'>Love you too 💞</button>" +
+    "<button onclick='loveSelect()'>Love you more 💖</button>";
+}
+
+function loveSelect(){
+    document.getElementById("result").innerHTML =
+    "🌸🧸 Nikky & Prem Forever 🧸🌸<br>" +
+    "<img src='https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif' width='200'><br>" +
+    "<h2>Love you Nikky ❤️</h2>" +
+    "<h3>- Yours Prem</h3>";
+
+    flowerRain();
+}
+
+function flowerRain(){
+    for(let i=0;i<30;i++){
+        let flower = document.createElement("div");
+        flower.classList.add("flower");
+        flower.innerHTML="🌸";
+        flower.style.left=Math.random()*100+"vw";
+        flower.style.animationDuration=(3+Math.random()*5)+"s";
+        document.body.appendChild(flower);
+    }
+}
+</script>
+
+</body>
+</html>
